@@ -1,0 +1,63 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header,
+main {
+  max-width: 900px;
+  width: 90%;
+  margin: 24px auto;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  width: 600px;
+}
+
+header h1 {
+  text-align: center;
+  line-height: 1.5;
+}
+
+article {
+  display: flex;
+  gap: 40px;
+  margin: 40px auto;
+}
+
+article h2 {
+  line-height: 1.5;
+}
+
+article span {
+  font-size: 14px;
+  color: dimgray;
+}
+
+article img {
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  header {
+    width: 400px;
+  }
+
+  header h1 {
+    font-size: 27px;
+  }
+
+  article h2 {
+    font-size: 20px;
+  }
+}
